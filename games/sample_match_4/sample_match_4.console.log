@@ -1,0 +1,128 @@
+Arbiter spawning:
+  P1: /tmp/c4_cpu_player
+  P2: /tmp/c4_cpu_player
+Game dir: games/sample_match_4
+
+--- After ply 0 (next: 1) ---
+| . . . . . . . |
+| . . . . . . . |
+| . . . . . . . |
+| . . . . . . . |
+| . . . . . . . |
+| . . . . . . . |
++ 0 1 2 3 4 5 6 +
+[player 1] move=1  player=1 col=3 strategy='cpu_heur' metric=0 cpu_ms=0.006 status=0
+
+--- After ply 1 (next: 2) ---
+| . . . . . . . |
+| . . . . . . . |
+| . . . . . . . |
+| . . . . . . . |
+| . . . . . . . |
+| . . . X . . . |
++ 0 1 2 3 4 5 6 +
+[player 2] move=2  player=2 col=3 strategy='cpu_heur' metric=0 cpu_ms=0.004 status=0
+[player 1] move=3  player=1 col=3 strategy='cpu_heur' metric=0 cpu_ms=0.006 status=0
+
+--- After ply 3 (next: 2) ---
+| . . . . . . . |
+| . . . . . . . |
+| . . . . . . . |
+| . . . X . . . |
+| . . . O . . . |
+| . . . X . . . |
++ 0 1 2 3 4 5 6 +
+[player 2] move=4  player=2 col=3 strategy='cpu_heur' metric=0 cpu_ms=0.005 status=0
+[player 1] move=5  player=1 col=3 strategy='cpu_heur' metric=0 cpu_ms=0.006 status=0
+
+--- After ply 5 (next: 2) ---
+| . . . . . . . |
+| . . . X . . . |
+| . . . O . . . |
+| . . . X . . . |
+| . . . O . . . |
+| . . . X . . . |
++ 0 1 2 3 4 5 6 +
+[player 2] move=6  player=2 col=3 strategy='cpu_heur' metric=0 cpu_ms=0.005 status=0
+[player 1] move=7  player=1 col=2 strategy='cpu_heur' metric=0 cpu_ms=0.009 status=0
+
+--- After ply 7 (next: 2) ---
+| . . . O . . . |
+| . . . X . . . |
+| . . . O . . . |
+| . . . X . . . |
+| . . . O . . . |
+| . . X X . . . |
++ 0 1 2 3 4 5 6 +
+[player 2] move=8  player=2 col=2 strategy='cpu_heur' metric=0 cpu_ms=0.012 status=0
+[player 1] move=9  player=1 col=2 strategy='cpu_heur' metric=0 cpu_ms=0.009 status=0
+
+--- After ply 9 (next: 2) ---
+| . . . O . . . |
+| . . . X . . . |
+| . . . O . . . |
+| . . X X . . . |
+| . . O O . . . |
+| . . X X . . . |
++ 0 1 2 3 4 5 6 +
+[player 2] move=10 player=2 col=2 strategy='cpu_heur' metric=0 cpu_ms=0.005 status=0
+[player 1] move=11 player=1 col=2 strategy='cpu_heur' metric=0 cpu_ms=0.005 status=0
+
+--- After ply 11 (next: 2) ---
+| . . . O . . . |
+| . . X X . . . |
+| . . O O . . . |
+| . . X X . . . |
+| . . O O . . . |
+| . . X X . . . |
++ 0 1 2 3 4 5 6 +
+[player 2] move=12 player=2 col=2 strategy='cpu_heur' metric=0 cpu_ms=0.013 status=0
+
+--- After ply 12 (next: 1) ---
+| . . O O . . . |
+| . . X X . . . |
+| . . O O . . . |
+| . . X X . . . |
+| . . O O . . . |
+| . . X X . . . |
++ 0 1 2 3 4 5 6 +
+[player 1] move=13 player=1 col=4 strategy='cpu_heur' metric=0 cpu_ms=0.008 status=0
+
+--- After ply 13 (next: 2) ---
+| . . O O . . . |
+| . . X X . . . |
+| . . O O . . . |
+| . . X X . . . |
+| . . O O . . . |
+| . . X X X . . |
++ 0 1 2 3 4 5 6 +
+[player 2] move=14 player=2 col=1 strategy='cpu_heur' metric=0 cpu_ms=0.006 status=0
+
+--- After ply 14 (next: 1) ---
+| . . O O . . . |
+| . . X X . . . |
+| . . O O . . . |
+| . . X X . . . |
+| . . O O . . . |
+| . O X X X . . |
++ 0 1 2 3 4 5 6 +
+[player 1] move=15 player=1 col=5 strategy='cpu_heur' metric=0 cpu_ms=0.003 status=1
+
+--- After ply 15 (next: 1) ---
+| . . O O . . . |
+| . . X X . . . |
+| . . O O . . . |
+| . . X X . . . |
+| . . O O . . . |
+| . O X X X X . |
++ 0 1 2 3 4 5 6 +
+
+=== FINAL BOARD ===
+| . . O O . . . |
+| . . X X . . . |
+| . . O O . . . |
+| . . X X . . . |
+| . . O O . . . |
+| . O X X X X . |
++ 0 1 2 3 4 5 6 +
+Result: Player 1 (X) wins  (15 plies)

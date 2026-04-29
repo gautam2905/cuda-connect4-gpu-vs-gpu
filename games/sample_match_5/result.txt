@@ -1,0 +1,4 @@
+p1=/tmp/c4_cpu_player
+p2=/tmp/c4_cpu_player
+status=1
+plies=15

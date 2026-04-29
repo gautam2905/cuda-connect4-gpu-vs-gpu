@@ -1,0 +1,15 @@
+build/
+bin/
+*.o
+*.obj
+
+# Most game artifacts are regenerated; only check in sample_match_* fixtures.
+games/match_*
+games/run*
+games/demo*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store

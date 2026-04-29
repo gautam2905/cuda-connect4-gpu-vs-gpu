@@ -1,0 +1,15 @@
+move=1  player=1 col=3 strategy='cpu_heur' metric=0 cpu_ms=0.004 status=0
+move=2  player=2 col=3 strategy='cpu_heur' metric=0 cpu_ms=0.022 status=0
+move=3  player=1 col=3 strategy='cpu_heur' metric=0 cpu_ms=0.009 status=0
+move=4  player=2 col=3 strategy='cpu_heur' metric=0 cpu_ms=0.013 status=0
+move=5  player=1 col=3 strategy='cpu_heur' metric=0 cpu_ms=0.014 status=0
+move=6  player=2 col=3 strategy='cpu_heur' metric=0 cpu_ms=0.009 status=0
+move=7  player=1 col=2 strategy='cpu_heur' metric=0 cpu_ms=0.011 status=0
+move=8  player=2 col=2 strategy='cpu_heur' metric=0 cpu_ms=0.011 status=0
+move=9  player=1 col=2 strategy='cpu_heur' metric=0 cpu_ms=0.012 status=0
+move=10 player=2 col=2 strategy='cpu_heur' metric=0 cpu_ms=0.009 status=0
+move=11 player=1 col=2 strategy='cpu_heur' metric=0 cpu_ms=0.005 status=0
+move=12 player=2 col=2 strategy='cpu_heur' metric=0 cpu_ms=0.009 status=0
+move=13 player=1 col=4 strategy='cpu_heur' metric=0 cpu_ms=0.004 status=0
+move=14 player=2 col=1 strategy='cpu_heur' metric=0 cpu_ms=0.004 status=0
+move=15 player=1 col=5 strategy='cpu_heur' metric=0 cpu_ms=0.003 status=1
